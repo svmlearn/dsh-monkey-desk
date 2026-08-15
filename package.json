@@ -1,7 +1,7 @@
 {
   "name": "dsh-monkey-desk",
   "description": "马喽办公室 (Monkey Desk) — multi-agent workstation visualization for DSH Web: watch subagents, dispatch tasks, redo work, archive roles.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "license": "MIT",
   "author": "svmlearn",
