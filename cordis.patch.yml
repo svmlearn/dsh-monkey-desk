@@ -1,0 +1,8 @@
+# dsh-monkey-desk bundle patch: inserts its plugin row into the web profile roster.
+# The bundle is the official dsh plugin shape — install it with
+# `dsh plugin --profile <name> add <path-or-git-url>`.
+# The single row mounts the host placeholder; the browser half loads via the
+# dsh.client declaration in package.json.
+- insert:
+    - id: monkey-desk
+      name: 'dsh-monkey-desk'

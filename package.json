@@ -1,0 +1,53 @@
+{
+  "name": "dsh-monkey-desk",
+  "description": "马喽办公室 (Monkey Desk) — multi-agent workstation visualization for DSH Web: watch subagents, dispatch tasks, redo work, archive roles.",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "author": "svmlearn",
+  "homepage": "https://github.com/svmlearn/dsh-monkey-desk#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/svmlearn/dsh-monkey-desk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/svmlearn/dsh-monkey-desk/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "dsh",
+    "multi-agent",
+    "subagent",
+    "visualization",
+    "plugin"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ],
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "react": "^18.2.0"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml"
+  ]
+}
